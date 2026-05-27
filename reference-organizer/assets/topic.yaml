@@ -1,0 +1,14 @@
+topic:
+  title: "TODO: 研究主题标题"
+  description: |
+    TODO: 在这里写你的总体指令/研究问题/范围边界。
+
+preferences:
+  language: "zh"
+  max_dir_depth: 2
+  formula_ocr: true
+  exclude_globs:
+    - "codex_review/**"
+    - "**/review.pdf"
+    - "**/*_review.pdf"
+

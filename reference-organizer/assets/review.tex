@@ -1,0 +1,64 @@
+% !TEX program = xelatex
+% Use TeXLive-bundled fonts for portability (avoid relying on OS fonts like STHeiti).
+\documentclass[UTF8,a4paper,fontset=fandol]{ctexart}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+% Improve line-breaking for long file paths / URLs (optional dependency).
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{}
+\urlstyle{tt}
+\makeatletter
+\def\UrlBreaks{\do\/\do-\do\_\do\.\do\?\do\&\do\#\do\%\do\=\do\+\do\;\do\:\do\@\do\,\do\!\do\|\do\~}
+\makeatother
+\setlength{\emergencystretch}{2em}
+
+% 超链接样式：不要红框，使用蓝色链接
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  urlcolor=blue,
+  citecolor=blue,
+  pdfborder={0 0 0},
+}
+
+% 位置标注宏：每条总结都必须使用（Sec + PDF页序）
+\newcommand{\loc}[2]{\textcolor{blue}{\textbf{[位置: #1; PDF p.#2]}}}
+\newcommand{\filepath}[1]{\begingroup\sloppy\path{#1}\endgroup}
+
+\setlist[itemize]{leftmargin=2em}
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{2}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\rightmark}}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% 让页眉优先显示“论文标题”（section/subsection 的可选短标题会进入 mark）
+\renewcommand{\sectionmark}[1]{\markboth{\thesection\ #1}{\thesection\ #1}}
+\renewcommand{\subsectionmark}[1]{\markright{\thesubsection\ #1}}
+
+\title{文献整理与综述}
+\author{}
+\date{\today}
+
+\begin{document}
+\maketitle
+\tableofcontents
+
+\section*{Topic}
+\addcontentsline{toc}{section}{Topic}
+\input{topic.tex}
+
+\clearpage
+% 目录结构与逐篇条目由脚本生成/维护
+\input{papers/index.tex}
+
+\end{document}

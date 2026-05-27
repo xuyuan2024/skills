@@ -1,0 +1,61 @@
+% 逐篇论文内容模板（不负责章节标题）
+% - 章节结构由 papers/index.tex 决定：
+%   - 根目录 PDF：以“论文标题”作为 \\section
+%   - 子目录 PDF：以“子目录名”作为 \\section，以“论文标题”作为 \\subsection
+%   - 更深目录：仍以第一层目录作为 \\section，把剩余目录折叠进论文标题，仍用 \\subsection
+% - 要求：每条总结都必须标注原文位置：Sec(编号/标题) + PDF页序
+
+\label{paper:<ID>}
+
+\noindent \textbf{文件：}\\
+{\small
+<FILE_LINES>
+}
+\noindent \textbf{标题：}<TITLE>\\
+
+% 写作要求（建议）：不要只写一句话；每个小节至少 2 条要点；每条要点建议 2--3 句，但必须能对应到同一处定位。
+% 尽量覆盖：研究场景/系统设定、决策变量、建模方法、目标函数/绩效指标、关键假设、主要理论结果、算法/实验设置、主要量化结果、局限与启示。
+
+\paragraph{概览}
+\begin{itemize}
+  \item \textbf{一句话总结：} TODO \loc{Sec TODO}{TODO}
+  \item \textbf{研究场景/系统：} TODO \loc{Sec TODO}{TODO}
+\end{itemize}
+
+\paragraph{研究问题}
+\begin{itemize}
+  \item TODO（包含：决策对象/目标/约束或权衡） \loc{Sec TODO}{TODO}
+  \item TODO（包含：为何难/为何重要/与已有工作差异） \loc{Sec TODO}{TODO}
+\end{itemize}
+
+\paragraph{模型与方法}
+\begin{itemize}
+  \item \textbf{模型：} TODO（关键建模/随机过程/排队结构/是否带放弃等） \loc{Sec TODO}{TODO}
+  \item \textbf{方法：} TODO（仿真/优化/算法/证明/求解流程） \loc{Sec TODO}{TODO}
+  \item \textbf{数据/实验设置：} TODO（参数校准/场景/对照组/敏感性） \loc{Sec TODO}{TODO}
+\end{itemize}
+
+\paragraph{主要结论}
+\begin{itemize}
+  \item TODO（尽量包含理论结果，如收敛性、渐进性质、收敛速度等） \loc{Sec TODO}{TODO}
+  \item TODO（尽量包含量化结果，如 \% 改善、成本/等待变化等） \loc{Sec TODO}{TODO}
+  \item TODO（稳健性/适用边界/关键机制解释） \loc{Sec TODO}{TODO}
+\end{itemize}
+
+\paragraph{贡献与局限}
+\begin{itemize}
+  \item \textbf{贡献：} TODO（方法论/理论/应用/管理启示分别说明） \loc{Sec TODO}{TODO}
+  \item \textbf{局限与未来：} TODO（未覆盖的假设/数据/场景；可延伸方向） \loc{Sec TODO}{TODO}
+\end{itemize}
+
+\paragraph{与 Topic 相关的要点（逐条标注出处）}
+\begin{itemize}
+  \item TODO \loc{Sec TODO}{TODO}
+  \item TODO \loc{Sec TODO}{TODO}
+  \item TODO \loc{Sec TODO}{TODO}
+\end{itemize}
+
+% \paragraph{关键公式/符号（可选，若无可删除）}
+% \begin{itemize}
+%   \item TODO（将原文公式转成 LaTeX；必要时生成证据片段再 OCR） \loc{Eq. TODO / Sec TODO}{TODO}
+% \end{itemize}
